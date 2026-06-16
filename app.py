@@ -1,3 +1,47 @@
+# ============================================================
+# 실행 방법
+# ============================================================
+#
+# [VS Code / 로컬 실행 시]
+# 1. 터미널 열기
+# 2. 프로젝트 폴더로 이동
+#
+#    cd Recycle_Version2
+#
+# 3. 필요한 라이브러리 설치
+#
+#    pip install -r requirements.txt
+#
+# 4. Streamlit 실행
+#
+#    streamlit run app.py
+#
+#
+## [Google Colab에서 실행 시] ★★★★★★
+# 1. 새 Colab 노트북 생성
+# 2. 아래 명령어를 셀에 순서대로 붙여넣고 실행
+#
+#    !git clone https://github.com/sykong-123/Recycle_Version2.git
+#    %cd Recycle_Version2
+#    !pip install -r requirements.txt
+#
+# 3. Streamlit 앱 실행 및 외부 접속 링크 생성
+#
+#    !wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O cloudflared
+#    !chmod +x cloudflared
+#    !streamlit run app.py --server.port 8501 & ./cloudflared tunnel --url http://localhost:8501
+#
+# 4. 출력되는 https://...trycloudflare.com 링크를 클릭하면 앱에 접속할 수 있습니다.
+#
+#
+# [주의사항]
+# - requirements.txt 안에 streamlit이 포함되어 있으므로 pip install -r requirements.txt 실행 시 Streamlit도 함께 설치됩니다.
+# - API 키는 코드에 직접 작성하지 않습니다.
+# - 실제 AI 분석을 사용하려면 실행된 웹앱의 사이드바에 본인의 API 키를 입력합니다.
+# - API 키가 없어도 테스트 모드를 켜면 목업 결과로 기능을 확인할 수 있습니다.
+# - Streamlit Cloud 배포 링크를 통해서도 별도 설치 없이 앱을 실행할 수 있습니다.
+# ============================================================================================================================
+
 import base64
 import html
 import json
